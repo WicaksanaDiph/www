@@ -1,0 +1,9 @@
+quizmobile/ 
+.env 
+vendor/ 
+node_modules/ 
+laravel-api-fondasi/ 
+check_db.php 
+*.sql 
+koneksi.php 
+Sem 4 PWeb/ 
